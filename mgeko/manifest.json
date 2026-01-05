@@ -1,0 +1,25 @@
+{
+    "name": "Mgeko extension",
+    "description": "add a button to read latest Manga/Manhwa/Manhua chapter",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+       
+        "default_icon": "logo.png"
+    },
+    "host_permissions": [
+        "https://www.mgeko.cc/*"
+    ],
+    "content_scripts": [
+        {
+            "js": [
+                "content.js"
+            ],
+            "matches": [
+                "https://www.mgeko.cc/*", 
+                "https://www.mgeko.cc/manga/*"
+            ],
+            "run_at": "document_end"
+        }
+    ]
+}

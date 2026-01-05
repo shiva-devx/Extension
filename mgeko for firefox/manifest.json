@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "MGEKO Latest Chapter Linker",
+  "version": "1.0",
+  "description": "Adds a 'Read Latest' button to mgeko.cc novel pages.",
+  
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "latest-chapter-linker@yourname.com",
+      "strict_min_version": "109.0"
+    }
+  },
+
+  "host_permissions": [
+    "https://www.mgeko.cc/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": ["https://www.mgeko.cc/manga/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
